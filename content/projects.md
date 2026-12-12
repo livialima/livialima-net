@@ -8,7 +8,7 @@ description: "Things I build and maintain."
 A free, open-source, month-long Linux server course I've maintained since 2020. 30,000+ learners worldwide.
 
 - Site: [linuxupskillchallenge.org](https://linuxupskillchallenge.org)
-- Companion series on [YouTube](https://www.youtube.com/@livia2lima)
+- Companion series on [YouTube](https://www.youtube.com/@livia2lima/search?query=linuxupskillchallenge)
 
 ## YouTube
 

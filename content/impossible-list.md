@@ -1,5 +1,8 @@
 ---
 title: "My Impossible List"
+date: 2024-05-30
+lastmod: 2026-12-12
+tags: ["list", "life"]
 description: "A living list of goals and experiences I'm working toward."
 ---
 
@@ -44,13 +47,20 @@ Based on the [CEFR](https://en.wikipedia.org/wiki/Common_European_Framework_of_R
 - [ ] Write a book
 - [ ] Make a documentary
 
+## Nerd/Creative Goals
+- [x] Learn how to play D&D (I've been with the same group for over 1 year and we play every week)
+- [x] Go to a Con ([HalCon 2022](https://halcon2022.sched.com/))
+- [ ] Watch a Meteor Shower
+- [ ] Read all the Sci-Fi Classics
+- [ ] Watch all Studio Ghibli's movies
+
 ## Geek Goals
 Based on [The Coders Bucket List](https://dev.to/remast/the-coders-bucket-list-138m)
 
-- [x] Bring a website to production ([you are looking at this beauty!](https://livialima.net "my website"))
+- [x] Bring a website to production ([yep, this one!](https://livialima.net "my website"))
+- [x] Learn Shell Scripting
 - [x] Learn to use vim
 - [ ] Learn to use emacs
-- [ ] Learn Shell Scripting
 - [ ] Compile my own Linux Kernel
 - [ ] Install and run stuff on FreeBSD
 - [ ] Contribute to Open Source
@@ -62,6 +72,8 @@ Based on [The Coders Bucket List](https://dev.to/remast/the-coders-bucket-list-1
 - [ ] Hack in a Capture the Flag Contest
 
 ## Beer Goals
+I've tasted [many beers over the years](https://www.instagram.com/stories/highlights/17870575438956539/) but I'm more focused on the experience now.
+
 - [ ] Do a Beer Tour
 - [ ] Drink a [trappist beer](https://en.wikipedia.org/wiki/Trappist_beer) at a belgian monastery
 - [ ] Drink [real ale](https://camra.org.uk/learn-discover/the-basics/what-is-real-ale/) at a British pub
@@ -72,7 +84,7 @@ Based on [The Coders Bucket List](https://dev.to/remast/the-coders-bucket-list-1
 - [ ] Visit [Delirium Village](https://www.deliriumvillage.com/) in Brussels and try as much of the 2000 beer options as possible (or as much as my liver can take)
 
 ## Health/Fitness Goals
-- [x] Get out of anti-depressants
+- [ ] Get out of anti-depressants `(returned Oct/2026)`
 - [ ] Get out of high blood pressure medication
 - [ ] Get my first pull-up
 - [ ] Deadlift 150kg (330lbs)
@@ -108,10 +120,8 @@ Based on [The Coders Bucket List](https://dev.to/remast/the-coders-bucket-list-1
 
 - [x] [FISL - Fórum Internacional de Software Livre](https://web.archive.org/web/20150713055504/http://softwarelivre.org/fisl16/o-evento/sobre-o-fisl) ([2015](https://www.facebook.com/media/set/?set=a.1424877627701838)) : **best thing I've ever done**. Absolutely life changing. So sad it's over.
 - [x] Medieval/Renaissance fairs
-    * [x] Jantar Medieval VI Edition ([2014](https://www.facebook.com/media/set/?set=a.240107426178870))
-    * [x] Noites Bárbaras V Edition ([2014](https://www.facebook.com/media/set/?set=a.260698884119724))
-    * [x] Jantar Medieval VII Edition ([2015](https://www.facebook.com/media/set/?set=a.1424809451041989))
-    * [x] Jantar Medieval VIII Edition ([2016](https://www.facebook.com/media/set/?set=a.497436407112636))
+    * [x] Noites Bárbaras ([2014](https://www.facebook.com/media/set/?set=a.260698884119724))
+    * [x] Jantar Medieval ([2014](https://www.facebook.com/media/set/?set=a.240107426178870), [2015](https://www.facebook.com/media/set/?set=a.1424809451041989), and [2016](https://www.facebook.com/media/set/?set=a.497436407112636))
 - [x] K-Pop concert
   - [x] BLACKPINK ([2025](https://www.instagram.com/stories/highlights/18066307099944564/))
 - [ ] Open Source Summit
@@ -129,22 +139,23 @@ Based on [The Coders Bucket List](https://dev.to/remast/the-coders-bucket-list-1
 - [ ] Winter Olympics
 
 ## Travel Goals
-- [x] [Canada](https://maps.app.goo.gl/hbKv1QSHTjQgCeNM9) (I live here now)
+- [x] [Brazil](https://maps.app.goo.gl/faxAgA2iYaeLk5139)
+    - [x] [Porto Alegre, RS](https://maps.app.goo.gl/WbXeqdxLmTWRd9J46) ([2012](https://www.facebook.com/media/set/?set=a.1425373267652274) and [2015](https://www.facebook.com/media/set/?set=a.1429090933947174))
+    - [x] [Gramado, RS](https://maps.app.goo.gl/9Q87UhGbyXsF2xe6A) and region ([2012](https://www.facebook.com/media/set/?set=a.1429141823942085))
+    - [x] [Águas de São Pedro, SP](https://maps.app.goo.gl/WVoNQZAgayDaNm948)
+    - [x] [Barra Bonita, SP](https://maps.app.goo.gl/38aQjRRrNHvVvsJS8)
+    - [x] [Ubatuba, SP](https://maps.app.goo.gl/sz6PoozX711BxdPm7) ([2026](https://www.instagram.com/stories/highlights/17962111050087950/))
+    - [x] [Curitiba, PR](https://maps.app.goo.gl/kHMgdy913CMkLzG69)
+- [x] [Canada](https://maps.app.goo.gl/hbKv1QSHTjQgCeNM9) (I lived there 2023-[2025](https://www.instagram.com/stories/highlights/18076913528489378/))
+    - [x] [Kitchener-Waterloo-Cambridge, ON]() ([2023](https://www.instagram.com/stories/highlights/18010998292824202/), [2024](https://www.instagram.com/stories/highlights/18311043586246566/))
     - [x] [Halifax, NS](https://maps.app.goo.gl/wbyqC9d9fcx2bCXr8) ([2022](https://www.instagram.com/stories/highlights/18077094721315419/))
-    - [x] [Toronto, ON](https://maps.app.goo.gl/rbjMm97YEivw27r3A) ([2024](https://www.instagram.com/stories/highlights/18028112513030137/)) - and I live in just a couple hours away, I'm there frequently
+    - [x] [Toronto, ON](https://maps.app.goo.gl/rbjMm97YEivw27r3A) ([2024](https://www.instagram.com/stories/highlights/18028112513030137/))
     - [ ] [Ottawa, ON](https://maps.app.goo.gl/6yKCqyMdW5SnJsa5A)
     - [ ] [Québec City, QC](https://maps.app.goo.gl/vaNstKFXg99gGzgp7)
     - [ ] [Lunenburg, NS](https://maps.app.goo.gl/4MQrUyJSy9nDVMjm7)
     - [ ] [Peggy's Cove Lighthouse, NS](https://maps.app.goo.gl/NJn8moW8ar9HBijw5)
     - [ ] [Cape Breton Island, NS](https://maps.app.goo.gl/RsMgfHitMCbLD762A)
     - [ ] [St. John's, NL](https://maps.app.goo.gl/2NHUR6DXKCHruXnP7)
-- [x] [Brazil](https://maps.app.goo.gl/faxAgA2iYaeLk5139) : used to live there, but it's a huge country with a lot to see, and I don't have photos of every trip
-    - [x] [Porto Alegre, RS](https://maps.app.goo.gl/WbXeqdxLmTWRd9J46) ([2012](https://www.facebook.com/media/set/?set=a.1425373267652274) and [2015](https://www.facebook.com/media/set/?set=a.1429090933947174))
-    - [x] [Gramado, RS](https://maps.app.goo.gl/9Q87UhGbyXsF2xe6A) and region ([2012](https://www.facebook.com/media/set/?set=a.1429141823942085))
-    - [x] [Águas de São Pedro, SP](https://maps.app.goo.gl/WVoNQZAgayDaNm948)
-    - [x] [Barra Bonita, SP](https://maps.app.goo.gl/38aQjRRrNHvVvsJS8)
-    - [x] [Ubatuba, SP](https://maps.app.goo.gl/sz6PoozX711BxdPm7)
-    - [x] [Curitiba, PR](https://maps.app.goo.gl/kHMgdy913CMkLzG69)
 - [ ] [Uruguay](https://maps.app.goo.gl/uUfR1DUe9Syc5EK78)
 - [ ] [Peru](https://maps.app.goo.gl/89JmV4rR9U1x3Je37)
     - [ ] [Machu Picchu](https://maps.app.goo.gl/jFwetgnyW5dvBS9o8)

@@ -14,4 +14,4 @@ The goals:
 - A place to keep notes I can link to and search later, without the pressure of a "blog".
 - A workflow I can keep up with: write markdown, commit, push, done.
 
-If you're reading this, it's working. Feel free to delete or rewrite this note.
+If you're reading this, it's working.
